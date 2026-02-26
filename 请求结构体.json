@@ -1,0 +1,34 @@
+{
+    "pvid": "20250923154901647096M3jNxUbA4Qhl",
+    "transid": "20250923154901647096M3jNxUbA4Qhl",
+    "sysid": "new_final_approval",
+    "orderid": "6889949834",
+    "ruleid": "SPMX",
+    "rulename": "RiskBlackList",
+    "stage": 0,
+    "isTest":true,
+    "userinfo": {
+        "type": "101",
+        "customertype": "99",
+        "applystage": 0,
+        "name": "黄钨",
+        "phone": "18690534403",
+        "idtype": "1",
+        "id": "441071199001051758"
+    },
+    "datasrc": [
+        {
+            "id": "EduStatusRouting",
+            "name": "数据快递数据源",
+            "fieldinfo": [
+                {
+                    "field": "IsStudentNew",
+                    "name": "近6个月小额贷收入（支付宝）",
+                    "vtype": "string"
+                }
+            ],
+            "type": "exhttp"
+        }
+    ],
+    "checkcredit": "202"
+}
